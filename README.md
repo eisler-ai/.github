@@ -1,3 +1,3 @@
 # .github
 
-Public Hyperstate Organization Profile
+Public Eisler Organization Profile
